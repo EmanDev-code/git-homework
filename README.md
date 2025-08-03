@@ -26,5 +26,3 @@
 8. Open a Pull Request for the project owners.  
 9. If they approve, they merge my changes into the original project.
 
-
-هل تريديني أساعدك ترفعي ه
